@@ -1,0 +1,74 @@
+      {
+        "_id": "697dc3e31647344449064f93",
+        "intro": {
+          "recipientName": "Em Yêu",
+          "backgroundMusic": {
+            "type": "sample",
+            "path": "/assets/musics/phepmau.mp3",
+            "name": "Phép Màu",
+            "url": null
+          }
+        },
+        "book": {
+          "pages": [
+            {
+              "pageNumber": 1,
+              "text": "Tết năm đó có lẽ là cái Tết đặc biệt nhất với anh, vì có em bên cạnh. Giữa không khí rộn ràng đầu năm, điều anh nhớ nhất vẫn là nụ cười của hai đứa mình trong bức ảnh này. Anh mong rằng sau này, nhiều cái Tết nữa mình vẫn sẽ ở cạnh nhau 🎉🎈",
+              "image": "https://i.postimg.cc/6QRPqdSh/image2-jpeg.jpg",
+              "_id": "697dc3e31647344449064f94"
+            },
+            {
+              "pageNumber": 2,
+              "text": "Giữa cả một cánh đồng hoa, người anh thấy đẹp nhất vẫn là em. Khoảnh khắc ấy bình yên đến mức anh chỉ muốn thời gian trôi chậm lại một chút. Cảm ơn em vì đã cùng anh tạo nên những kỷ niệm dịu dàng như này 💞",
+              "image": "https://i.postimg.cc/tgPcJhf3/image5-jpeg.jpg",
+              "_id": "697dc3e31647344449064f95"
+            },
+            {
+              "pageNumber": 3,
+              "text": "Biển hôm đó rất đẹp, nhưng điều làm anh nhớ mãi là cảm giác được đi cạnh em. Tiếng sóng, gió biển và tiếng cười của hai đứa hòa vào nhau thành một kỷ niệm không thể quên 🌊☔",
+              "image": "https://i.postimg.cc/jjN12z94/image4-jpeg.jpg",
+              "_id": "697dc3e31647344449064f96"
+            },
+            {
+              "pageNumber": 4,
+              "text": "Tiệc sinh nhật trở nên ý nghĩa hơn vì có em ở bên. Không cần gì quá lớn lao, chỉ cần cùng nhau thổi nến và cười vui như vậy là anh đã thấy đủ hạnh phúc rồi. Cảm ơn em vì đã xuất hiện và làm những ngày đặc biệt của anh trở nên trọn vẹn hơn 🎂💖",
+              "image": "https://i.postimg.cc/PJfq4b8B/eb6c3a27-2a29-46bc-9304-07c69e048935.jpg",
+              "_id": "697dc3e31647344449064f97"
+            },
+            {
+              "pageNumber": 5,
+              "text": "Khoảnh khắc đứng cạnh em ngắm pháo hoa, anh chỉ ước thời gian dừng lại lâu hơn một chút. Ánh sáng rực rỡ trên bầu trời cũng không bằng niềm vui khi có em bên cạnh. Anh mong rằng sau này, mỗi lần pháo hoa nở, chúng ta vẫn sẽ cùng nhau ngước nhìn như vậy nhé em yêu 💕💖",
+              "image": "https://i.postimg.cc/RZJZXZNZ/c1b0b772-f84e-49e2-a08a-ef7e2da1385d.jpg",
+              "_id": "697dc3e31647344449064f98"
+            }
+          ]
+        },
+        "final": {
+          "enabled": true,
+          "wishes": [
+            "Happy Valentine’s Day 💖",
+            "Mãi bên nhau nhé 💕",
+            "Anh yêu em nhiều 💓",
+            "Iuuu Ái Phươnggg 😘",
+            "Thương em nhất luôn á 🥰",
+            "Ở cạnh nhau hoài nha 💗",
+            "Yêu em hơn mỗi ngày 💞",
+            "Bên em là hạnh phúc 💘",
+            "Cảm ơn em vì đã đến 💖",
+            "Anh chỉ cần em thôi 💕",
+            "Nắm tay nhau thật lâu nha 💓",
+            "Nhớ em nhiều lắm đó 🥺💗",
+            "Mãi là của nhau nhé 💞",
+            "Yêu em không cần lý do 💘",
+            "Ở bên anh đừng rời xa nha 💖",
+            "Iu em nhìuuuu 😚",
+            "Thương Ái Phương nhất trên đời 💕",
+            "Hạnh phúc khi có em 💓",
+            "Yêu em tới già luôn 😘",
+            "Mình cùng nhau đi hết đời nha 💞"
+          ]
+        },
+        "createdAt": "2026-01-31T08:57:07.218Z",
+        "updatedAt": "2026-02-02T11:48:42.276Z",
+        "__v": 0
+      }
